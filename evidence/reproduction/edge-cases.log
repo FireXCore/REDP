@@ -1,0 +1,3 @@
+PASS frozen=0 full_domain=65538 replay/inverse/order/range
+PASS frozen=32768 full_domain=65538 replay/inverse/order/range
+PASS frozen=32769 full_domain=65538 replay/inverse/order/range

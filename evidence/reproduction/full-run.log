@@ -1,0 +1,261 @@
+(Modulus-1)=[ 9d ff ff ff ff ff ff ff ff ff ff ff 3f 00 00 00 00 00]
+Plaintext X=[ 67 45 c6 23 69 98 73 48 51 dc ff 5c 0a 00 00 00 00 00]
+Encrypted X=[ e4 17 d3 30 25 39 68 60 d1 dc f7 dd 39 00 00 00 00 00]
+Dec(Enc(X))=[ 67 45 c6 23 69 98 73 48 51 dc ff 5c 0a 00 00 00 00 00]
+Enc-Dec cycle result=OK
+// [T0] TestVec check is...OK
+// [T1] TestVec check is...OK
+// [T2] TestVec check is...OK
+// [T3] TestVec check is...OK
+// [T4] TestVec check is...OK
+// [T5] TestVec check is...OK
+// [T6] TestVec check is...OK
+// [T7] TestVec check is...OK
+// [T8] TestVec check is...OK
+// [T9] TestVec check is...OK
+// [T10] TestVec check is...OK
+// [T11] TestVec check is...OK
+// [T12] TestVec check is...OK
+// [T13] TestVec check is...OK
+// [T14] TestVec check is...OK
+// [T15] TestVec check is...OK
+// [T16] TestVec check is...OK
+// [T17] TestVec check is...OK
+// [T18] TestVec check is...OK
+// [T19] TestVec check is...OK
+// [T20] TestVec check is...OK
+// [T21] TestVec check is...OK
+// [T22] TestVec check is...OK
+// [T23] TestVec check is...OK
+// [T24] TestVec check is...OK
+// [T25] TestVec check is...OK
+// [T26] TestVec check is...OK
+// [T27] TestVec check is...OK
+// [T28] TestVec check is...OK
+// [T29] TestVec check is...OK
+// [T30] TestVec check is...OK
+// [T31] TestVec check is...OK
+// [T32] TestVec check is...OK
+// [T33] TestVec check is...OK
+// [T34] TestVec check is...OK
+// [T35] TestVec check is...OK
+// [T36] TestVec check is...OK
+// [T37] TestVec check is...OK
+// [T38] TestVec check is...OK
+// [T39] TestVec check is...OK
+// [T40] TestVec check is...OK
+// [T41] TestVec check is...OK
+// [T42] TestVec check is...OK
+// [T43] TestVec check is...OK
+// [T44] TestVec check is...OK
+// [T45] TestVec check is...OK
+// [T46] TestVec check is...OK
+// [T47] TestVec check is...OK
+// [T48] TestVec check is...OK
+// [T49] TestVec check is...OK
+// [T50] TestVec check is...OK
+// [T51] TestVec check is...OK
+// [T52] TestVec check is...OK
+// [T53] TestVec check is...OK
+// [T54] TestVec check is...OK
+// [T55] TestVec check is...OK
+// [T56] TestVec check is...OK
+// [T57] TestVec check is...OK
+// [T58] TestVec check is...OK
+// [T59] TestVec check is...OK
+// [T60] TestVec check is...OK
+// [T61] TestVec check is...OK
+// [T62] TestVec check is...OK
+// [T63] TestVec check is...OK
+// [T64] TestVec check is...OK
+// [T65] TestVec check is...OK
+// [T66] TestVec check is...OK
+// [T67] TestVec check is...OK
+// [S0] TestVec check is...OK
+// [S1] TestVec check is...OK
+// [S2] TestVec check is...OK
+// [S3] TestVec check is...OK
+// [S4] TestVec check is...OK
+// [S5] TestVec check is...OK
+// [S6] TestVec check is...OK
+// [S7] TestVec check is...OK
+// [S8] TestVec check is...OK
+// [S9] TestVec check is...OK
+// [S10] TestVec check is...OK
+// [S11] TestVec check is...OK
+// [S12] TestVec check is...OK
+// [S13] TestVec check is...OK
+// [S14] TestVec check is...OK
+// [S15] TestVec check is...OK
+// [S16] TestVec check is...OK
+// [S17] TestVec check is...OK
+// [S18] TestVec check is...OK
+// [S19] TestVec check is...OK
+// [S20] TestVec check is...OK
+// [S21] TestVec check is...OK
+// [S22] TestVec check is...OK
+// [S23] TestVec check is...OK
+// [S24] TestVec check is...OK
+// [S25] TestVec check is...OK
+// [S26] TestVec check is...OK
+// [S27] TestVec check is...OK
+// [S28] TestVec check is...OK
+// [S29] TestVec check is...OK
+// [S30] TestVec check is...OK
+// [D0] TestVec check is...OK
+// [D1] TestVec check is...OK
+// [D2] TestVec check is...OK
+// [D3] TestVec check is...OK
+// [D4] TestVec check is...OK
+// [D5] TestVec check is...OK
+// [D6] TestVec check is...OK
+// [D7] TestVec check is...OK
+// [D8] TestVec check is...OK
+// [D9] TestVec check is...OK
+// [D10] TestVec check is...OK
+// [D11] TestVec check is...OK
+// [D12] TestVec check is...OK
+// [D13] TestVec check is...OK
+// [D14] TestVec check is...OK
+// [D15] TestVec check is...OK
+// [D16] TestVec check is...OK
+// [D17] TestVec check is...OK
+// [D18] TestVec check is...OK
+// [D19] TestVec check is...OK
+// [D20] TestVec check is...OK
+// [D21] TestVec check is...OK
+// [D22] TestVec check is...OK
+// [D23] TestVec check is...OK
+// [D24] TestVec check is...OK
+// [D25] TestVec check is...OK
+// [D26] TestVec check is...OK
+// [D27] TestVec check is...OK
+// [D28] TestVec check is...OK
+// [D29] TestVec check is...OK
+// [D30] TestVec check is...OK
+// [D31] TestVec check is...OK
+// [D32] TestVec check is...OK
+// [D33] TestVec check is...OK
+// [D34] TestVec check is...OK
+// [D35] TestVec check is...OK
+// [D36] TestVec check is...OK
+// [D37] TestVec check is...OK
+// [D38] TestVec check is...OK
+// [D39] TestVec check is...OK
+// [D40] TestVec check is...OK
+// [D41] TestVec check is...OK
+// [D42] TestVec check is...OK
+// [D43] TestVec check is...OK
+// [D44] TestVec check is...OK
+// [D45] TestVec check is...OK
+// [D46] TestVec check is...OK
+// [D47] TestVec check is...OK
+// [D48] TestVec check is...OK
+// [D49] TestVec check is...OK
+// [D50] TestVec check is...OK
+// [D51] TestVec check is...OK
+// [D52] TestVec check is...OK
+// [D53] TestVec check is...OK
+// [D54] TestVec check is...OK
+// [D55] TestVec check is...OK
+// [D56] TestVec check is...OK
+// [D57] TestVec check is...OK
+// [D58] TestVec check is...OK
+// [D59] TestVec check is...OK
+// [D60] TestVec check is...OK
+// [D61] TestVec check is...OK
+// [D62] TestVec check is...OK
+// [D63] TestVec check is...OK
+// [D64] TestVec check is...OK
+// [D65] TestVec check is...OK
+// [D66] TestVec check is...OK
+// [D67] TestVec check is...OK
+// [D68] TestVec check is...OK
+// [D69] TestVec check is...OK
+// [D70] TestVec check is...OK
+// [D71] TestVec check is...OK
+// [D72] TestVec check is...OK
+// [D73] TestVec check is...OK
+// [D74] TestVec check is...OK
+// [D75] TestVec check is...OK
+// [D76] TestVec check is...OK
+// [D77] TestVec check is...OK
+// [D78] TestVec check is...OK
+// [D79] TestVec check is...OK
+// [D80] TestVec check is...OK
+// [D81] TestVec check is...OK
+// [D82] TestVec check is...OK
+// [D83] TestVec check is...OK
+// [D84] TestVec check is...OK
+// [D85] TestVec check is...OK
+// [D86] TestVec check is...OK
+// [D87] TestVec check is...OK
+// [D88] TestVec check is...OK
+// [D89] TestVec check is...OK
+// [D90] TestVec check is...OK
+// [D91] TestVec check is...OK
+// [D92] TestVec check is...OK
+// [D93] TestVec check is...OK
+// [D94] TestVec check is...OK
+// [D95] TestVec check is...OK
+// [D96] TestVec check is...OK
+// [D97] TestVec check is...OK
+// [D98] TestVec check is...OK
+// [D99] TestVec check is...OK
+// [D100] TestVec check is...OK
+// [D101] TestVec check is...OK
+// [D102] TestVec check is...OK
+// [D103] TestVec check is...OK
+// [D104] TestVec check is...OK
+// [D105] TestVec check is...OK
+// [D106] TestVec check is...OK
+// [D107] TestVec check is...OK
+// [D108] TestVec check is...OK
+// [D109] TestVec check is...OK
+// [D110] TestVec check is...OK
+// [D111] TestVec check is...OK
+// [D112] TestVec check is...OK
+// [D113] TestVec check is...OK
+// [D114] TestVec check is...OK
+// [D115] TestVec check is...OK
+// [D116] TestVec check is...OK
+// [D117] TestVec check is...OK
+// [D118] TestVec check is...OK
+// [D119] TestVec check is...OK
+// [D120] TestVec check is...OK
+// [D121] TestVec check is...OK
+// [D122] TestVec check is...OK
+// [D123] TestVec check is...OK
+// [D124] TestVec check is...OK
+// [D125] TestVec check is...OK
+// [D126] TestVec check is...OK
+// [C0] TestVec check is...OK
+// [C1] TestVec check is...OK
+// [C2] TestVec check is...OK
+// [C3] TestVec check is...OK
+// [C4] TestVec check is...OK
+// [C5] TestVec check is...OK
+// [C6] TestVec check is...OK
+PASS Python binding, cached/uncached equivalence, reproducibility, prefix, context sanity, rejected decreasing frozen count
+PASS namespace binding, disjoint IDs, cross-slot rejection, frozen prefix, uint32 slot edge
+vendors=25 numbers=2500000
+vendors=50 numbers=5000000
+vendors=75 numbers=7500000
+vendors=100 numbers=10000000
+vendors=125 numbers=12500000
+vendors=150 numbers=15000000
+vendors=175 numbers=17500000
+vendors=200 numbers=20000000
+vendors=225 numbers=22500000
+vendors=250 numbers=25000000
+vendors=275 numbers=27500000
+vendors=300 numbers=30000000
+vendors=325 numbers=32500000
+vendors=350 numbers=35000000
+vendors=375 numbers=37500000
+vendors=400 numbers=40000000
+vendors=425 numbers=42500000
+vendors=450 numbers=45000000
+vendors=475 numbers=47500000
+vendors=500 numbers=50000000
+RESULT vendors=500 numbers=50000000 global_distinct=50000000 global_duplicates=0 global_inverse_checks=50000000 inverse_checks=50000000 frozen_checks=25000000 order_checks=83333500 checksum=10573663777276168098 seconds=21.412 failed=0

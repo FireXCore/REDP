@@ -1,0 +1,3 @@
+cache_bytes_two_merges=1048576
+contexts=16 merge_keys=32 inverse_checks=1600000 total_distinct_aes_blocks=4192269 max_blocks_per_merge=135263 observed_workload_switch_term=8.0775534830e-28
+frozen_old_domain_count=10000 of 10000
